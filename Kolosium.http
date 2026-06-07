@@ -1,0 +1,6 @@
+@Kolosium_HostAddress = http://localhost:5131
+
+GET {{Kolosium_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
